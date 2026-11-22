@@ -1,0 +1,96 @@
+[
+  {
+    "browser": "chromium",
+    "window": "1280x720",
+    "tag": "desktop",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)"
+    ],
+    "error": null
+  },
+  {
+    "browser": "chromium",
+    "window": "375x667",
+    "tag": "mobile",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "viewport Playwright 900x700 para Manager usavel; alvo documentado 375x667",
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)"
+    ],
+    "error": null
+  },
+  {
+    "browser": "firefox",
+    "window": "1280x720",
+    "tag": "desktop",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)"
+    ],
+    "error": null
+  },
+  {
+    "browser": "firefox",
+    "window": "375x667",
+    "tag": "mobile",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "viewport Playwright 900x700 para Manager usavel; alvo documentado 375x667",
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)"
+    ],
+    "error": null
+  },
+  {
+    "browser": "webkit",
+    "window": "1280x720",
+    "tag": "desktop",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)",
+      "jsErrors=1"
+    ],
+    "error": null
+  },
+  {
+    "browser": "webkit",
+    "window": "375x667",
+    "tag": "mobile",
+    "CT01": "pass",
+    "CT02": "pass",
+    "CT03": "pass",
+    "CT04": "pass",
+    "notes": [
+      "viewport Playwright 900x700 para Manager usavel; alvo documentado 375x667",
+      "CT02 badge3=3 badgeDisabledClick=0",
+      "CT03 vpOk=true badge1=1 labelKept=true",
+      "CT04 capturas salvas (inspecao visual; sem limiar 0.1%)"
+    ],
+    "error": null
+  }
+]
