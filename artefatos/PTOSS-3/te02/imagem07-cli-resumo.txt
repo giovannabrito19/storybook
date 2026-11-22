@@ -1,0 +1,6 @@
+﻿CLI Vitest --project=storybook (3 reexecucoes apos restauracao do play)
+Run 1: Test Files 3 passed | Tests 8 passed | Duration ~9.13s
+Run 2: Test Files 3 passed | Tests 8 passed | Duration ~7.01s
+Run 3: Test Files 3 passed | Tests 8 passed | Duration ~7.55s
+Equivalencia UI: Component tests passed (suite completa); LoggedIn e stories sem play aprovadas.
+Falha controlada (antes da restauracao): Logged In FAIL na UI e na CLI (1 failed | 1 passed em Page.stories.ts).
